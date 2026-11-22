@@ -246,6 +246,22 @@ function track(name, params) {
   if (typeof window.gtag === "function") window.gtag("event", name, params || {});
 }
 
+/* Kliknięcia w adres e-mail i numer telefonu. Pomiar zaawansowany GA4 liczy
+   tylko linki prowadzące na inne domeny (http/https) — mailto: i tel: pomija,
+   a to najważniejsze „kontakty” na stronie fotografa. Jeden nasłuch na całym
+   dokumencie obejmuje też linki dorysowywane później przez JavaScript. */
+function initContactLinkTracking() {
+  document.addEventListener("click", (e) => {
+    const a = e.target && e.target.closest ? e.target.closest('a[href^="mailto:"], a[href^="tel:"]') : null;
+    if (!a) return;
+    const href = a.getAttribute("href") || "";
+    track(href.startsWith("tel:") ? "phone_click" : "email_click", {
+      link_url: href,
+      page_path: window.location.pathname,
+    });
+  });
+}
+
 function applyI18n() {
   document.documentElement.lang = state.lang;
   $$("[data-i18n]").forEach(el => {
@@ -274,12 +290,10 @@ function renderHome() {
   $("#homeListPoster").innerHTML = projs.map((p, i) => {
     return `
     <article class="cell c${i+1}" data-slug="${p.slug}" itemscope itemtype="https://schema.org/CreativeWork">
-      <div class="num">${p.no} / ${tr("w.works", L)}</div>
       <div class="title">
         <h2 class="title-text"><a href="${routeToPath("project", p.slug, L)}" itemprop="url"><span itemprop="name">${p.title[L]}</span></a></h2>
         <div class="thumb-frame" role="img" aria-label="${attr(p.title[L])} — ${tr("w.preview", L)}"${homeCellThumb(p) ? ` style="background-image:url('${thumbPath(homeCellThumb(p))}')"` : ""}></div>
       </div>
-      <div class="meta"><span itemprop="dateCreated">${p.year}</span> · <span itemprop="contentLocation">${p.place[L]}</span> · ${p.works} ${worksLabel(p.works, L)}</div>
     </article>
   `;}).join("");
 
@@ -1948,6 +1962,7 @@ function init() {
   if (nextMobile) nextMobile.addEventListener("click", navProjectNext);
 
   initContactForm();
+  initContactLinkTracking();
 
   // przełącznik stykówki
   const sheetBtn = $("#pjSheetBtn");

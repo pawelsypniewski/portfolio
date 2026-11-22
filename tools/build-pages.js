@@ -520,19 +520,16 @@ const COVER = {
 // do projektów nie istniały w kodzie źródłowym: Google je wyrenderuje, ale
 // roboty Bing i boty AI (GPTBot, ClaudeBot) zwykle JavaScriptu nie uruchamiają.
 function homeGrid(projects, lang) {
-  const works = tr("w.works", lang);
   return projects
     .map((p, i) => {
       const title = escapeHtml(p.title[lang]);
       const href = pathFor("project", p.slug, lang);
       return `
     <article class="cell c${i + 1}" data-slug="${escapeHtml(p.slug)}" itemscope itemtype="https://schema.org/CreativeWork">
-      <div class="num">${escapeHtml(p.no)} / ${works}</div>
       <div class="title">
         <h2 class="title-text"><a href="${href}" itemprop="url"><span itemprop="name">${title}</span></a></h2>
         <div class="thumb-frame" role="img" aria-label="${title} — ${tr("w.preview", lang)}"${thumbStyle(p.thumb || (p.images || [])[0])}></div>
       </div>
-      <div class="meta"><span itemprop="dateCreated">${escapeHtml(p.year)}</span> · <span itemprop="contentLocation">${escapeHtml(p.place[lang])}</span> · ${p.works} ${worksLabel(p.works, lang)}</div>
     </article>
   `;
     })
@@ -830,6 +827,11 @@ function projectPage(p, lang, projects) {
         creditText: AUTHOR,
         creator: { "@id": `${BASE}/#person` },
         copyrightNotice: `© ${p.year} ${AUTHOR}`,
+        // Grafika Google pokazuje przy zdjęciu etykietę „Licencjonowany” i link
+        // „Uzyskaj licencję”, gdy opis podaje obie strony: warunków i zakupu.
+        // Odbitki i prawa do publikacji załatwia się przez stronę Kontakt.
+        license: `${BASE}${pathFor("contact", null, L)}`,
+        acquireLicensePage: `${BASE}${pathFor("contact", null, L)}`,
       })),
     },
   };

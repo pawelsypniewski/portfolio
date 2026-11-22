@@ -24,3 +24,6 @@ certificate-of-authenticity.svg
 
 # Audyty strony (raporty robocze) — nie publikować
 audyt-*.md
+
+# Podgląd redesignu (prototyp) — nie publikować
+redesign/
