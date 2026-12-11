@@ -828,15 +828,6 @@
     margin-top: 4px;
     opacity: 0.65;
   }
-  .proj-top .pj-meta {
-    font-family: 'JetBrains Mono', ui-monospace, monospace;
-    font-weight: 400;
-    font-size: 11px;
-    letter-spacing: 0.06em;
-    text-transform: uppercase;
-    text-align: right;
-    line-height: 1.5;
-  }
 
   /* ---- PROJECT NAV — przejście do poprzedniego/następnego projektu ---- */
   .proj-titleblock { display: flex; flex-direction: column; gap: 6px; min-width: 0; }
@@ -2155,7 +2146,6 @@
 
     .proj-top { padding: 32px 56px 22px; }
     .proj-top .pj-title { font-size: clamp(40px, 3.6vw, 64px); }
-    .proj-top .pj-meta { font-size: 13px; }
     .proj-top .pj-sub { font-size: 12px; }
     .proj-bottom { padding: 18px 56px 28px; font-size: 13px; }
     .proj-slide { padding: 48px 56px; }
@@ -2191,7 +2181,6 @@
 
     .proj-top { padding: 48px 120px 32px; }
     .proj-top .pj-title { font-size: clamp(48px, 4vw, 72px); }
-    .proj-top .pj-meta { font-size: 14px; }
 
     .text-page { padding: 140px 120px 120px; max-width: 2400px; gap: 140px; }
     .text-page .page-h { font-size: clamp(100px, 7.5vw, 180px); }
@@ -2500,7 +2489,6 @@
       padding: 16px 18px;
     }
     .proj-top .pj-title { font-size: clamp(28px, 8vw, 40px); }
-    .proj-top .pj-meta { text-align: left; }
     .pj-projnav { font-size: 10px; gap: 10px; margin-top: 8px; }
     .pj-projnav-btn { max-width: 130px; }
     /* Wysokość sceny ustawia JS pod bieżące zdjęcie (app.js: fitProjectStage).
@@ -2630,7 +2618,7 @@
     /* Project view */
     .proj-top { padding: 14px; }
     .proj-top .pj-title { font-size: clamp(22px, 7vw, 30px); }
-    .proj-top .pj-sub, .proj-top .pj-meta { font-size: 10px; }
+    .proj-top .pj-sub { font-size: 10px; }
     .proj-stage { min-height: 280px; }
     .proj-slide { padding: 10px; }
     .proj-bottom { padding: 10px 14px 14px; font-size: 10px; }
@@ -2741,7 +2729,6 @@
     .proj-stage { height: calc(100vh - 100px); min-height: 220px; }
     .proj-top { padding: 8px 16px; flex-direction: row; gap: 10px; }
     .proj-top .pj-title { font-size: clamp(18px, 3vw, 26px); }
-    .proj-top .pj-meta { font-size: 10px; text-align: right; }
     .proj-bottom { padding: 6px 16px; flex-direction: row; font-size: 10px; gap: 12px; }
     .proj-nav-left, .proj-nav-right { display: block; }
     .proj-nav-arrow { font-size: 11px; }
@@ -3140,7 +3127,6 @@
               <a class="pj-projnav-btn" id="pjProjNext" href="/" aria-hidden="true" tabindex="-1"></a>
             </div>
           </div>
-          <div class="pj-meta" id="pjMeta">2024<br>The Lost<br>15 works</div>
         </div>
         <div class="proj-stage">
           <div class="proj-track" id="pjTrack"><div class="proj-slide"><picture><source media="(max-width: 720px)" srcset="/images/labirynt/s/01.webp 800w, /images/labirynt/m/01.webp 1200w" sizes="100vw"><img src="/images/labirynt/01.webp" width="1000" height="1500" alt="A laughing young man with cropped hair, close-up portrait in flash light" data-index="0" loading="eager" fetchpriority="high" decoding="async"></picture></div><div class="proj-slide"><picture><source media="(max-width: 720px)" srcset="/images/labirynt/s/02.webp 800w, /images/labirynt/m/02.webp 1200w" sizes="100vw"><img src="/images/labirynt/02.webp" width="1500" height="1000" alt="Wisps of smoke from a cigarette held in a hand against a black background" data-index="1" loading="lazy" fetchpriority="auto" decoding="async"></picture></div><div class="proj-slide"><picture><source media="(max-width: 720px)" srcset="/images/labirynt/s/03.webp 800w, /images/labirynt/m/03.webp 1200w" sizes="100vw"><img src="/images/labirynt/03.webp" width="1500" height="998" alt="A person covering their face with a hand against the camera, hard flash light" data-index="2" loading="lazy" fetchpriority="auto" decoding="async"></picture></div><div class="proj-slide"><picture><source media="(max-width: 720px)" srcset="/images/labirynt/s/04.webp 800w, /images/labirynt/m/04.webp 1200w" sizes="100vw"><img src="/images/labirynt/04.webp" width="1500" height="998" alt="Rows of white crosses in a cemetery at night, lit by flash" data-index="3" loading="lazy" fetchpriority="auto" decoding="async"></picture></div><div class="proj-slide"><picture><source media="(max-width: 720px)" srcset="/images/labirynt/s/05.webp 800w, /images/labirynt/m/05.webp 1200w" sizes="100vw"><img src="/images/labirynt/05.webp" width="998" height="1500" alt="Fence posts on an embankment along a road at night, black sky" data-index="4" loading="lazy" fetchpriority="auto" decoding="async"></picture></div><div class="proj-slide"><picture><source media="(max-width: 720px)" srcset="/images/labirynt/s/06.webp 800w, /images/labirynt/m/06.webp 1200w" sizes="100vw"><img src="/images/labirynt/06.webp" width="1500" height="998" alt="Night landscape: scrub and trees in flash light, snowflakes or rain in the air" data-index="5" loading="lazy" fetchpriority="auto" decoding="async"></picture></div><div class="proj-slide"><picture><source media="(max-width: 720px)" srcset="/images/labirynt/s/07.webp 800w, /images/labirynt/m/07.webp 1200w" sizes="100vw"><img src="/images/labirynt/07.webp" width="998" height="1500" alt="An old telephone booth with a round hood by a wire fence, at night" data-index="6" loading="lazy" fetchpriority="auto" decoding="async"></picture></div><div class="proj-slide"><picture><source media="(max-width: 720px)" srcset="/images/labirynt/s/08.webp 800w, /images/labirynt/m/08.webp 1200w" sizes="100vw"><img src="/images/labirynt/08.webp" width="998" height="1500" alt="A lone figure walking across snowy ground at night, snowflakes in the air" data-index="7" loading="lazy" fetchpriority="auto" decoding="async"></picture></div><div class="proj-slide"><picture><source media="(max-width: 720px)" srcset="/images/labirynt/s/09.webp 800w, /images/labirynt/m/09.webp 1200w" sizes="100vw"><img src="/images/labirynt/09.webp" width="1500" height="998" alt="A bridge on piers over a river at night, flash-lit branches on the left" data-index="8" loading="lazy" fetchpriority="auto" decoding="async"></picture></div><div class="proj-slide"><picture><source media="(max-width: 720px)" srcset="/images/labirynt/s/10.webp 800w, /images/labirynt/m/10.webp 1200w" sizes="100vw"><img src="/images/labirynt/10.webp" width="1000" height="1500" alt="A young woman in large glasses with shiny ribbons on her head, close-up" data-index="9" loading="lazy" fetchpriority="auto" decoding="async"></picture></div><div class="proj-slide"><picture><source media="(max-width: 720px)" srcset="/images/labirynt/s/11.webp 800w, /images/labirynt/m/11.webp 1200w" sizes="100vw"><img src="/images/labirynt/11.webp" width="1500" height="1000" alt="Tyre tracks on a snowy lot at night, street lamps behind" data-index="10" loading="lazy" fetchpriority="auto" decoding="async"></picture></div><div class="proj-slide"><picture><source media="(max-width: 720px)" srcset="/images/labirynt/s/12.webp 800w, /images/labirynt/m/12.webp 1200w" sizes="100vw"><img src="/images/labirynt/12.webp" width="1000" height="1500" alt="A plume of smoke and sparks from a firework rocket over bushes, at night" data-index="11" loading="lazy" fetchpriority="auto" decoding="async"></picture></div><div class="proj-slide"><picture><source media="(max-width: 720px)" srcset="/images/labirynt/s/13.webp 800w, /images/labirynt/m/13.webp 1200w" sizes="100vw"><img src="/images/labirynt/13.webp" width="1000" height="1500" alt="A disco ball hanging from a branch in the dark, reflecting the flash" data-index="12" loading="lazy" fetchpriority="auto" decoding="async"></picture></div><div class="proj-slide"><picture><source media="(max-width: 720px)" srcset="/images/labirynt/s/14.webp 800w, /images/labirynt/m/14.webp 1200w" sizes="100vw"><img src="/images/labirynt/14.webp" width="1500" height="998" alt="An empty corner of a bare room with pipes and stubs in the walls" data-index="13" loading="lazy" fetchpriority="auto" decoding="async"></picture></div><div class="proj-slide"><picture><source media="(max-width: 720px)" srcset="/images/labirynt/s/15.webp 800w, /images/labirynt/m/15.webp 1200w" sizes="100vw"><img src="/images/labirynt/15.webp" width="998" height="1500" alt="Profile of a young woman with a large hoop earring and open mouth, close-up in flash light" data-index="14" loading="lazy" fetchpriority="auto" decoding="async"></picture></div></div>

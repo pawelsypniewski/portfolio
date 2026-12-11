@@ -828,15 +828,6 @@
     margin-top: 4px;
     opacity: 0.65;
   }
-  .proj-top .pj-meta {
-    font-family: 'JetBrains Mono', ui-monospace, monospace;
-    font-weight: 400;
-    font-size: 11px;
-    letter-spacing: 0.06em;
-    text-transform: uppercase;
-    text-align: right;
-    line-height: 1.5;
-  }
 
   /* ---- PROJECT NAV — przejście do poprzedniego/następnego projektu ---- */
   .proj-titleblock { display: flex; flex-direction: column; gap: 6px; min-width: 0; }
@@ -2155,7 +2146,6 @@
 
     .proj-top { padding: 32px 56px 22px; }
     .proj-top .pj-title { font-size: clamp(40px, 3.6vw, 64px); }
-    .proj-top .pj-meta { font-size: 13px; }
     .proj-top .pj-sub { font-size: 12px; }
     .proj-bottom { padding: 18px 56px 28px; font-size: 13px; }
     .proj-slide { padding: 48px 56px; }
@@ -2191,7 +2181,6 @@
 
     .proj-top { padding: 48px 120px 32px; }
     .proj-top .pj-title { font-size: clamp(48px, 4vw, 72px); }
-    .proj-top .pj-meta { font-size: 14px; }
 
     .text-page { padding: 140px 120px 120px; max-width: 2400px; gap: 140px; }
     .text-page .page-h { font-size: clamp(100px, 7.5vw, 180px); }
@@ -2500,7 +2489,6 @@
       padding: 16px 18px;
     }
     .proj-top .pj-title { font-size: clamp(28px, 8vw, 40px); }
-    .proj-top .pj-meta { text-align: left; }
     .pj-projnav { font-size: 10px; gap: 10px; margin-top: 8px; }
     .pj-projnav-btn { max-width: 130px; }
     /* Wysokość sceny ustawia JS pod bieżące zdjęcie (app.js: fitProjectStage).
@@ -2630,7 +2618,7 @@
     /* Project view */
     .proj-top { padding: 14px; }
     .proj-top .pj-title { font-size: clamp(22px, 7vw, 30px); }
-    .proj-top .pj-sub, .proj-top .pj-meta { font-size: 10px; }
+    .proj-top .pj-sub { font-size: 10px; }
     .proj-stage { min-height: 280px; }
     .proj-slide { padding: 10px; }
     .proj-bottom { padding: 10px 14px 14px; font-size: 10px; }
@@ -2741,7 +2729,6 @@
     .proj-stage { height: calc(100vh - 100px); min-height: 220px; }
     .proj-top { padding: 8px 16px; flex-direction: row; gap: 10px; }
     .proj-top .pj-title { font-size: clamp(18px, 3vw, 26px); }
-    .proj-top .pj-meta { font-size: 10px; text-align: right; }
     .proj-bottom { padding: 6px 16px; flex-direction: row; font-size: 10px; gap: 12px; }
     .proj-nav-left, .proj-nav-right { display: block; }
     .proj-nav-arrow { font-size: 11px; }
@@ -3164,7 +3151,6 @@
               <a class="pj-projnav-btn" id="pjProjNext" href="/" aria-hidden="true" tabindex="-1"></a>
             </div>
           </div>
-          <div class="pj-meta" id="pjMeta">2024<br>On artificial intelligence<br>17 works</div>
         </div>
         <div class="proj-stage">
           <div class="proj-track" id="pjTrack"><div class="proj-slide"><picture><source media="(max-width: 720px)" srcset="/images/ustawienia/s/01.webp 800w, /images/ustawienia/m/01.webp 1200w" sizes="100vw"><img src="/images/ustawienia/01.webp" width="1500" height="1500" alt="Title plate of the series: small text and a QR code on a white plate" data-index="0" loading="eager" fetchpriority="high" decoding="async"></picture></div><div class="proj-slide"><picture><source media="(max-width: 720px)" srcset="/images/ustawienia/s/02.webp 800w, /images/ustawienia/m/02.webp 1200w" sizes="100vw"><img src="/images/ustawienia/02.webp" width="1500" height="1500" alt="Torso of a figure in a costume made of circuit boards, hands resting on the thighs; wet plate collodion" data-index="1" loading="lazy" fetchpriority="auto" decoding="async"></picture></div><div class="proj-slide"><picture><source media="(max-width: 720px)" srcset="/images/ustawienia/s/03.webp 800w, /images/ustawienia/m/03.webp 1200w" sizes="100vw"><img src="/images/ustawienia/03.webp" width="1500" height="1500" alt="Portrait of a woman with a shaved head in a breastplate of circuit boards, hands folded on her chest" data-index="2" loading="lazy" fetchpriority="auto" decoding="async"></picture></div><div class="proj-slide"><picture><source media="(max-width: 720px)" srcset="/images/ustawienia/s/04.webp 800w, /images/ustawienia/m/04.webp 1200w" sizes="100vw"><img src="/images/ustawienia/04.webp" width="1500" height="1500" alt="A small figure in a dark costume in the middle of an empty, hazy space; emulsion streaks along the edges" data-index="3" loading="lazy" fetchpriority="auto" decoding="async"></picture></div><div class="proj-slide"><picture><source media="(max-width: 720px)" srcset="/images/ustawienia/s/05.webp 800w, /images/ustawienia/m/05.webp 1200w" sizes="100vw"><img src="/images/ustawienia/05.webp" width="1500" height="1500" alt="People waiting at a city bus stop with high-rises behind them; image marked by emulsion streaks" data-index="4" loading="lazy" fetchpriority="auto" decoding="async"></picture></div><div class="proj-slide"><picture><source media="(max-width: 720px)" srcset="/images/ustawienia/s/06.webp 800w, /images/ustawienia/m/06.webp 1200w" sizes="100vw"><img src="/images/ustawienia/06.webp" width="1500" height="1500" alt="A figure embracing a huge wrinkled spherical form on a lawn; trees in the background" data-index="5" loading="lazy" fetchpriority="auto" decoding="async"></picture></div><div class="proj-slide"><picture><source media="(max-width: 720px)" srcset="/images/ustawienia/s/07.webp 800w, /images/ustawienia/m/07.webp 1200w" sizes="100vw"><img src="/images/ustawienia/07.webp" width="1500" height="1500" alt="A figure in a circuit-board costume with an outstretched arm in front of a hedge and a fence; bright streaks on the plate" data-index="6" loading="lazy" fetchpriority="auto" decoding="async"></picture></div><div class="proj-slide"><picture><source media="(max-width: 720px)" srcset="/images/ustawienia/s/08.webp 800w, /images/ustawienia/m/08.webp 1200w" sizes="100vw"><img src="/images/ustawienia/08.webp" width="1500" height="1500" alt="A person with a shaved head in a costume sitting sideways at a table on a café terrace" data-index="7" loading="lazy" fetchpriority="auto" decoding="async"></picture></div><div class="proj-slide"><picture><source media="(max-width: 720px)" srcset="/images/ustawienia/s/09.webp 800w, /images/ustawienia/m/09.webp 1200w" sizes="100vw"><img src="/images/ustawienia/09.webp" width="1500" height="1500" alt="A group of people at a table in a café garden, among them a figure in a circuit-board costume" data-index="8" loading="lazy" fetchpriority="auto" decoding="async"></picture></div><div class="proj-slide"><picture><source media="(max-width: 720px)" srcset="/images/ustawienia/s/10.webp 800w, /images/ustawienia/m/10.webp 1200w" sizes="100vw"><img src="/images/ustawienia/10.webp" width="1500" height="1500" alt="Figures walking in single file along a pavement in front of a building; their upside-down reflections at the top" data-index="9" loading="lazy" fetchpriority="auto" decoding="async"></picture></div><div class="proj-slide"><picture><source media="(max-width: 720px)" srcset="/images/ustawienia/s/11.webp 800w, /images/ustawienia/m/11.webp 1200w" sizes="100vw"><img src="/images/ustawienia/11.webp" width="1500" height="1500" alt="Pedestrians on a crossing, a costumed figure among them; high-rises and plate streaks in the background" data-index="10" loading="lazy" fetchpriority="auto" decoding="async"></picture></div><div class="proj-slide"><picture><source media="(max-width: 720px)" srcset="/images/ustawienia/s/12.webp 800w, /images/ustawienia/m/12.webp 1200w" sizes="100vw"><img src="/images/ustawienia/12.webp" width="1500" height="1500" alt="A figure in a circuit-board breastplate against glass office towers" data-index="11" loading="lazy" fetchpriority="auto" decoding="async"></picture></div><div class="proj-slide"><picture><source media="(max-width: 720px)" srcset="/images/ustawienia/s/13.webp 800w, /images/ustawienia/m/13.webp 1200w" sizes="100vw"><img src="/images/ustawienia/13.webp" width="1500" height="1500" alt="An audience in deckchairs under parasols at an outdoor screening; hazy image with emulsion damage" data-index="12" loading="lazy" fetchpriority="auto" decoding="async"></picture></div><div class="proj-slide"><picture><source media="(max-width: 720px)" srcset="/images/ustawienia/s/14.webp 800w, /images/ustawienia/m/14.webp 1200w" sizes="100vw"><img src="/images/ustawienia/14.webp" width="1500" height="1500" alt="A face with a shaved head emerging from beneath large dark leaves; smeared emulsion" data-index="13" loading="lazy" fetchpriority="auto" decoding="async"></picture></div><div class="proj-slide"><picture><source media="(max-width: 720px)" srcset="/images/ustawienia/s/15.webp 800w, /images/ustawienia/m/15.webp 1200w" sizes="100vw"><img src="/images/ustawienia/15.webp" width="1500" height="1500" alt="Two dark silhouettes in half-light, one in a circuit-board costume; grainy, stained plate" data-index="14" loading="lazy" fetchpriority="auto" decoding="async"></picture></div><div class="proj-slide"><picture><source media="(max-width: 720px)" srcset="/images/ustawienia/s/16.webp 800w, /images/ustawienia/m/16.webp 1200w" sizes="100vw"><img src="/images/ustawienia/16.webp" width="1500" height="1500" alt="A costumed figure standing among large banana leaves in a garden" data-index="15" loading="lazy" fetchpriority="auto" decoding="async"></picture></div><div class="proj-slide"><picture><source media="(max-width: 720px)" srcset="/images/ustawienia/s/17.webp 800w, /images/ustawienia/m/17.webp 1200w" sizes="100vw"><img src="/images/ustawienia/17.webp" width="1500" height="1500" alt="Portrait of a woman with a shaved head in circuit-board armour, blurred round lights around her" data-index="16" loading="lazy" fetchpriority="auto" decoding="async"></picture></div></div>

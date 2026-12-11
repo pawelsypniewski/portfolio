@@ -828,15 +828,6 @@
     margin-top: 4px;
     opacity: 0.65;
   }
-  .proj-top .pj-meta {
-    font-family: 'JetBrains Mono', ui-monospace, monospace;
-    font-weight: 400;
-    font-size: 11px;
-    letter-spacing: 0.06em;
-    text-transform: uppercase;
-    text-align: right;
-    line-height: 1.5;
-  }
 
   /* ---- PROJECT NAV — przejście do poprzedniego/następnego projektu ---- */
   .proj-titleblock { display: flex; flex-direction: column; gap: 6px; min-width: 0; }
@@ -2155,7 +2146,6 @@
 
     .proj-top { padding: 32px 56px 22px; }
     .proj-top .pj-title { font-size: clamp(40px, 3.6vw, 64px); }
-    .proj-top .pj-meta { font-size: 13px; }
     .proj-top .pj-sub { font-size: 12px; }
     .proj-bottom { padding: 18px 56px 28px; font-size: 13px; }
     .proj-slide { padding: 48px 56px; }
@@ -2191,7 +2181,6 @@
 
     .proj-top { padding: 48px 120px 32px; }
     .proj-top .pj-title { font-size: clamp(48px, 4vw, 72px); }
-    .proj-top .pj-meta { font-size: 14px; }
 
     .text-page { padding: 140px 120px 120px; max-width: 2400px; gap: 140px; }
     .text-page .page-h { font-size: clamp(100px, 7.5vw, 180px); }
@@ -2500,7 +2489,6 @@
       padding: 16px 18px;
     }
     .proj-top .pj-title { font-size: clamp(28px, 8vw, 40px); }
-    .proj-top .pj-meta { text-align: left; }
     .pj-projnav { font-size: 10px; gap: 10px; margin-top: 8px; }
     .pj-projnav-btn { max-width: 130px; }
     /* Wysokość sceny ustawia JS pod bieżące zdjęcie (app.js: fitProjectStage).
@@ -2630,7 +2618,7 @@
     /* Project view */
     .proj-top { padding: 14px; }
     .proj-top .pj-title { font-size: clamp(22px, 7vw, 30px); }
-    .proj-top .pj-sub, .proj-top .pj-meta { font-size: 10px; }
+    .proj-top .pj-sub { font-size: 10px; }
     .proj-stage { min-height: 280px; }
     .proj-slide { padding: 10px; }
     .proj-bottom { padding: 10px 14px 14px; font-size: 10px; }
@@ -2741,7 +2729,6 @@
     .proj-stage { height: calc(100vh - 100px); min-height: 220px; }
     .proj-top { padding: 8px 16px; flex-direction: row; gap: 10px; }
     .proj-top .pj-title { font-size: clamp(18px, 3vw, 26px); }
-    .proj-top .pj-meta { font-size: 10px; text-align: right; }
     .proj-bottom { padding: 6px 16px; flex-direction: row; font-size: 10px; gap: 12px; }
     .proj-nav-left, .proj-nav-right { display: block; }
     .proj-nav-arrow { font-size: 11px; }
@@ -3056,7 +3043,6 @@
               <a class="pj-projnav-btn" id="pjProjNext" href="/" aria-hidden="true" tabindex="-1"></a>
             </div>
           </div>
-          <div class="pj-meta" id="pjMeta">2023<br>Quantum vision<br>8 works</div>
         </div>
         <div class="proj-stage">
           <div class="proj-track" id="pjTrack"><div class="proj-slide"><picture><source media="(max-width: 720px)" srcset="/images/superpozycja/s/01.webp 800w, /images/superpozycja/m/01.webp 1200w" sizes="100vw"><img src="/images/superpozycja/01.webp" width="1500" height="1125" alt="A skyscraper façade shot from below, rows of windows blurred by multiple exposure" data-index="0" loading="eager" fetchpriority="high" decoding="async"></picture></div><div class="proj-slide"><picture><source media="(max-width: 720px)" srcset="/images/superpozycja/s/02.webp 800w, /images/superpozycja/m/02.webp 1200w" sizes="100vw"><img src="/images/superpozycja/02.webp" width="1500" height="1125" alt="Outline of a high-rise against the sky, shaken by multiple exposure" data-index="1" loading="lazy" fetchpriority="auto" decoding="async"></picture></div><div class="proj-slide"><picture><source media="(max-width: 720px)" srcset="/images/superpozycja/s/03.webp 800w, /images/superpozycja/m/03.webp 1200w" sizes="100vw"><img src="/images/superpozycja/03.webp" width="1500" height="1125" alt="A rounded glass office tower between dark blocks, the image stretched by camera movement" data-index="2" loading="lazy" fetchpriority="auto" decoding="async"></picture></div><div class="proj-slide"><picture><source media="(max-width: 720px)" srcset="/images/superpozycja/s/04.webp 800w, /images/superpozycja/m/04.webp 1200w" sizes="100vw"><img src="/images/superpozycja/04.webp" width="1125" height="1500" alt="Overlapping office façades with a grid of windows, vertical frame" data-index="3" loading="lazy" fetchpriority="auto" decoding="async"></picture></div><div class="proj-slide"><picture><source media="(max-width: 720px)" srcset="/images/superpozycja/s/05.webp 800w, /images/superpozycja/m/05.webp 1200w" sizes="100vw"><img src="/images/superpozycja/05.webp" width="1500" height="1125" alt="The arc of a circular structure with radiating streaks, zoom blur" data-index="4" loading="lazy" fetchpriority="auto" decoding="async"></picture></div><div class="proj-slide"><picture><source media="(max-width: 720px)" srcset="/images/superpozycja/s/06.webp 800w, /images/superpozycja/m/06.webp 1200w" sizes="100vw"><img src="/images/superpozycja/06.webp" width="1500" height="1125" alt="Tops of office towers seen from below, tilted and blurred against a white sky" data-index="5" loading="lazy" fetchpriority="auto" decoding="async"></picture></div><div class="proj-slide"><picture><source media="(max-width: 720px)" srcset="/images/superpozycja/s/07.webp 800w, /images/superpozycja/m/07.webp 1200w" sizes="100vw"><img src="/images/superpozycja/07.webp" width="1500" height="1125" alt="Concentric rings and spiral streaks around a dark point, an abstraction from multiple exposure" data-index="6" loading="lazy" fetchpriority="auto" decoding="async"></picture></div><div class="proj-slide"><picture><source media="(max-width: 720px)" srcset="/images/superpozycja/s/08.webp 800w, /images/superpozycja/m/08.webp 1200w" sizes="100vw"><img src="/images/superpozycja/08.webp" width="1500" height="1125" alt="Bright beams converging radially towards a dark sky, blurred by motion" data-index="7" loading="lazy" fetchpriority="auto" decoding="async"></picture></div></div>

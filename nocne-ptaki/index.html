@@ -828,15 +828,6 @@
     margin-top: 4px;
     opacity: 0.65;
   }
-  .proj-top .pj-meta {
-    font-family: 'JetBrains Mono', ui-monospace, monospace;
-    font-weight: 400;
-    font-size: 11px;
-    letter-spacing: 0.06em;
-    text-transform: uppercase;
-    text-align: right;
-    line-height: 1.5;
-  }
 
   /* ---- PROJECT NAV — przejście do poprzedniego/następnego projektu ---- */
   .proj-titleblock { display: flex; flex-direction: column; gap: 6px; min-width: 0; }
@@ -2155,7 +2146,6 @@
 
     .proj-top { padding: 32px 56px 22px; }
     .proj-top .pj-title { font-size: clamp(40px, 3.6vw, 64px); }
-    .proj-top .pj-meta { font-size: 13px; }
     .proj-top .pj-sub { font-size: 12px; }
     .proj-bottom { padding: 18px 56px 28px; font-size: 13px; }
     .proj-slide { padding: 48px 56px; }
@@ -2191,7 +2181,6 @@
 
     .proj-top { padding: 48px 120px 32px; }
     .proj-top .pj-title { font-size: clamp(48px, 4vw, 72px); }
-    .proj-top .pj-meta { font-size: 14px; }
 
     .text-page { padding: 140px 120px 120px; max-width: 2400px; gap: 140px; }
     .text-page .page-h { font-size: clamp(100px, 7.5vw, 180px); }
@@ -2500,7 +2489,6 @@
       padding: 16px 18px;
     }
     .proj-top .pj-title { font-size: clamp(28px, 8vw, 40px); }
-    .proj-top .pj-meta { text-align: left; }
     .pj-projnav { font-size: 10px; gap: 10px; margin-top: 8px; }
     .pj-projnav-btn { max-width: 130px; }
     /* Wysokość sceny ustawia JS pod bieżące zdjęcie (app.js: fitProjectStage).
@@ -2630,7 +2618,7 @@
     /* Project view */
     .proj-top { padding: 14px; }
     .proj-top .pj-title { font-size: clamp(22px, 7vw, 30px); }
-    .proj-top .pj-sub, .proj-top .pj-meta { font-size: 10px; }
+    .proj-top .pj-sub { font-size: 10px; }
     .proj-stage { min-height: 280px; }
     .proj-slide { padding: 10px; }
     .proj-bottom { padding: 10px 14px 14px; font-size: 10px; }
@@ -2741,7 +2729,6 @@
     .proj-stage { height: calc(100vh - 100px); min-height: 220px; }
     .proj-top { padding: 8px 16px; flex-direction: row; gap: 10px; }
     .proj-top .pj-title { font-size: clamp(18px, 3vw, 26px); }
-    .proj-top .pj-meta { font-size: 10px; text-align: right; }
     .proj-bottom { padding: 6px 16px; flex-direction: row; font-size: 10px; gap: 12px; }
     .proj-nav-left, .proj-nav-right { display: block; }
     .proj-nav-arrow { font-size: 11px; }
@@ -3056,7 +3043,6 @@
               <a class="pj-projnav-btn" id="pjProjNext" href="/" aria-hidden="true" tabindex="-1"></a>
             </div>
           </div>
-          <div class="pj-meta" id="pjMeta">2025<br>Nocny styl życia<br>8 prac</div>
         </div>
         <div class="proj-stage">
           <div class="proj-track" id="pjTrack"><div class="proj-slide"><picture><source media="(max-width: 720px)" srcset="/images/nocne-ptaki/s/04.webp 800w, /images/nocne-ptaki/m/04.webp 1200w" sizes="100vw"><img src="/images/nocne-ptaki/04.webp" width="2000" height="1331" alt="Tłum rozbawionych młodych ludzi na imprezie, półnagi mężczyzna z naklejką na czole, ktoś wskazuje palcem" data-index="0" loading="eager" fetchpriority="high" decoding="async"></picture></div><div class="proj-slide"><picture><source media="(max-width: 720px)" srcset="/images/nocne-ptaki/s/03.webp 800w, /images/nocne-ptaki/m/03.webp 1200w" sizes="100vw"><img src="/images/nocne-ptaki/03.webp" width="2000" height="1331" alt="Dwie młode kobiety z torbami na zakupy patrzą w telefony na skrzyżowaniu nocą" data-index="1" loading="lazy" fetchpriority="auto" decoding="async"></picture></div><div class="proj-slide"><picture><source media="(max-width: 720px)" srcset="/images/nocne-ptaki/s/01.webp 800w, /images/nocne-ptaki/m/01.webp 1200w" sizes="100vw"><img src="/images/nocne-ptaki/01.webp" width="2000" height="1333" alt="Para przy stoliku w barze otoczona kłębami dymu, niebieskie światło" data-index="2" loading="lazy" fetchpriority="auto" decoding="async"></picture></div><div class="proj-slide"><picture><source media="(max-width: 720px)" srcset="/images/nocne-ptaki/s/07.webp 800w, /images/nocne-ptaki/m/07.webp 1200w" sizes="100vw"><img src="/images/nocne-ptaki/07.webp" width="2000" height="1331" alt="Mężczyzna w czapce kapitańskiej wita się z kolegą, obok roześmiana kobieta; nocą na ulicy" data-index="3" loading="lazy" fetchpriority="auto" decoding="async"></picture></div><div class="proj-slide"><picture><source media="(max-width: 720px)" srcset="/images/nocne-ptaki/s/06.webp 800w, /images/nocne-ptaki/m/06.webp 1200w" sizes="100vw"><img src="/images/nocne-ptaki/06.webp" width="2000" height="1331" alt="Kobieta w czerwonej peruce i czerwonym futrze z papierosem w tłumie przed klubem" data-index="4" loading="lazy" fetchpriority="auto" decoding="async"></picture></div><div class="proj-slide"><picture><source media="(max-width: 720px)" srcset="/images/nocne-ptaki/s/08.webp 800w, /images/nocne-ptaki/m/08.webp 1200w" sizes="100vw"><img src="/images/nocne-ptaki/08.webp" width="2000" height="1331" alt="Trzy osoby idą nocą przez plac, jedna z kieliszkiem w ręce" data-index="5" loading="lazy" fetchpriority="auto" decoding="async"></picture></div><div class="proj-slide"><picture><source media="(max-width: 720px)" srcset="/images/nocne-ptaki/s/02.webp 800w, /images/nocne-ptaki/m/02.webp 1200w" sizes="100vw"><img src="/images/nocne-ptaki/02.webp" width="2000" height="1333" alt="Młody mężczyzna patrzy w telefon przy rusztowaniu, za nim koledzy; nocna impreza" data-index="6" loading="lazy" fetchpriority="auto" decoding="async"></picture></div><div class="proj-slide"><picture><source media="(max-width: 720px)" srcset="/images/nocne-ptaki/s/05.webp 800w, /images/nocne-ptaki/m/05.webp 1200w" sizes="100vw"><img src="/images/nocne-ptaki/05.webp" width="2000" height="1331" alt="Dwaj mężczyźni pochyleni nad czymś na chodniku, jeden w czerwonych spodniach; nocą" data-index="7" loading="lazy" fetchpriority="auto" decoding="async"></picture></div></div>

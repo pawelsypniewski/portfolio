@@ -818,7 +818,6 @@ function renderProject() {
 
   $("#pjTitle").textContent = p.title[L];
   $("#pjSub").textContent   = `${p.no} / ${p.category[L]}`;
-  $("#pjMeta").innerHTML    = `${p.year}<br>${p.place[L]}<br>${p.works} ${worksLabel(p.works, L)}`;
   $("#pjCaption").textContent = p.caption[L];
 
   const descEl = $("#pjDescription");

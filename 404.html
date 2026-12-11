@@ -830,15 +830,6 @@
     margin-top: 4px;
     opacity: 0.65;
   }
-  .proj-top .pj-meta {
-    font-family: 'JetBrains Mono', ui-monospace, monospace;
-    font-weight: 400;
-    font-size: 11px;
-    letter-spacing: 0.06em;
-    text-transform: uppercase;
-    text-align: right;
-    line-height: 1.5;
-  }
 
   /* ---- PROJECT NAV — przejście do poprzedniego/następnego projektu ---- */
   .proj-titleblock { display: flex; flex-direction: column; gap: 6px; min-width: 0; }
@@ -2157,7 +2148,6 @@
 
     .proj-top { padding: 32px 56px 22px; }
     .proj-top .pj-title { font-size: clamp(40px, 3.6vw, 64px); }
-    .proj-top .pj-meta { font-size: 13px; }
     .proj-top .pj-sub { font-size: 12px; }
     .proj-bottom { padding: 18px 56px 28px; font-size: 13px; }
     .proj-slide { padding: 48px 56px; }
@@ -2193,7 +2183,6 @@
 
     .proj-top { padding: 48px 120px 32px; }
     .proj-top .pj-title { font-size: clamp(48px, 4vw, 72px); }
-    .proj-top .pj-meta { font-size: 14px; }
 
     .text-page { padding: 140px 120px 120px; max-width: 2400px; gap: 140px; }
     .text-page .page-h { font-size: clamp(100px, 7.5vw, 180px); }
@@ -2502,7 +2491,6 @@
       padding: 16px 18px;
     }
     .proj-top .pj-title { font-size: clamp(28px, 8vw, 40px); }
-    .proj-top .pj-meta { text-align: left; }
     .pj-projnav { font-size: 10px; gap: 10px; margin-top: 8px; }
     .pj-projnav-btn { max-width: 130px; }
     /* Wysokość sceny ustawia JS pod bieżące zdjęcie (app.js: fitProjectStage).
@@ -2632,7 +2620,7 @@
     /* Project view */
     .proj-top { padding: 14px; }
     .proj-top .pj-title { font-size: clamp(22px, 7vw, 30px); }
-    .proj-top .pj-sub, .proj-top .pj-meta { font-size: 10px; }
+    .proj-top .pj-sub { font-size: 10px; }
     .proj-stage { min-height: 280px; }
     .proj-slide { padding: 10px; }
     .proj-bottom { padding: 10px 14px 14px; font-size: 10px; }
@@ -2743,7 +2731,6 @@
     .proj-stage { height: calc(100vh - 100px); min-height: 220px; }
     .proj-top { padding: 8px 16px; flex-direction: row; gap: 10px; }
     .proj-top .pj-title { font-size: clamp(18px, 3vw, 26px); }
-    .proj-top .pj-meta { font-size: 10px; text-align: right; }
     .proj-bottom { padding: 6px 16px; flex-direction: row; font-size: 10px; gap: 12px; }
     .proj-nav-left, .proj-nav-right { display: block; }
     .proj-nav-arrow { font-size: 11px; }
@@ -2910,7 +2897,6 @@
               <a class="pj-projnav-btn" id="pjProjNext" href="/" aria-hidden="true" tabindex="-1"></a>
             </div>
           </div>
-          <div class="pj-meta" id="pjMeta">—</div>
         </div>
         <div class="proj-stage">
           <div class="proj-track" id="pjTrack"></div>

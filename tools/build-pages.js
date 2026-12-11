@@ -796,7 +796,6 @@ function projectPage(p, lang, projects) {
     fill: {
       homeListPoster: homeGrid(projects, L),
       pjSub: escapeHtml(`${p.no} / ${p.category[L]}`),
-      pjMeta: `${escapeHtml(p.year)}<br>${escapeHtml(p.place[L])}<br>${p.works} ${worksLabel(p.works, L)}`,
       pjTrack: slides,
       pjCaption: escapeHtml(p.caption[L]),
       pjCounter: `01/${String(images.length).padStart(2, "0")}`,
