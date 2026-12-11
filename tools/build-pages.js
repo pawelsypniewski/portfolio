@@ -953,8 +953,17 @@ async function build() {
     gallery: projects,
     lcpImage,
   });
+  // Skrypty dostają w adresie skrót swojej treści (?v=…). Serwer trzyma pliki
+  // w pamięci przeglądarki 10 minut; bez tego nowa strona mogła dostać stary
+  // app.js, który szukał usuniętych elementów i blokował przechodzenie dalej.
+  const withScriptVersions = (html) =>
+    html.replace(/src="\/(data|loader|app)\.js(?:\?v=[0-9a-f]+)?"/g, (_, name) => {
+      const body = fs.readFileSync(path.join(ROOT, `${name}.js`));
+      const v = require("crypto").createHash("sha1").update(body).digest("hex").slice(0, 10);
+      return `src="/${name}.js?v=${v}"`;
+    });
   const template = applyBody(
-    applyHead(fs.readFileSync(path.join(ROOT, "index.html"), "utf8"), plHome),
+    applyHead(withScriptVersions(fs.readFileSync(path.join(ROOT, "index.html"), "utf8")), plHome),
     plHome,
     i18n
   );
