@@ -444,6 +444,10 @@
 <style>
   /* ---------- RESET / BASE ---------- */
   *,*::before,*::after { box-sizing: border-box; margin: 0; padding: 0; -webkit-tap-highlight-color: transparent; }
+  /* Tytuły projektów: minuskuły, odmiana Medium, mniejsze niż imię w nagłówku
+     (uwagi prof. Karlasa, 12.2026). Jeden współczynnik skaluje wszystkie
+     rozmiary z zapytań o szerokość ekranu niżej. */
+  :root { --home-title-scale: 0.72; --proj-title-scale: 0.78; --title-weight: 500; --page-h-scale: 0.5; }
   html, body { height: 100%; }
   body {
     font-family: 'Futura', 'Futura PT', 'Jost', 'Helvetica Neue', Helvetica, Arial, sans-serif;
@@ -765,13 +769,12 @@
     text-transform: uppercase;
   }
   .home-poster .cell .title {
-    font-size: clamp(22px, 2.8vw, 48px);
+    font-size: calc(clamp(22px, 2.8vw, 48px) * var(--home-title-scale));
     word-break: break-word;
-    font-weight: 900;
-    /* 0.95 zamiast 0.9 — polskie ogonki (Ą, Ę) nie stykają się z kolejną linią */
-    line-height: 0.95;
-    letter-spacing: -0.025em;
-    text-transform: uppercase;
+    font-weight: var(--title-weight);
+    /* minuskuły mają wydłużenia (ł, j, g) — więcej światła między liniami */
+    line-height: 1.05;
+    letter-spacing: -0.01em;
   }
   .home-poster .cell .meta {
     font-family: 'JetBrains Mono', ui-monospace, monospace;
@@ -813,11 +816,10 @@
     border-bottom: 1px solid #000;
   }
   .proj-top .pj-title {
-    font-size: clamp(28px, 3.2vw, 48px);
-    font-weight: 900;
-    line-height: 0.95;
-    letter-spacing: -0.02em;
-    text-transform: uppercase;
+    font-size: calc(clamp(28px, 3.2vw, 48px) * var(--proj-title-scale));
+    font-weight: var(--title-weight);
+    line-height: 1.05;
+    letter-spacing: -0.01em;
   }
   .proj-top .pj-sub {
     font-family: 'JetBrains Mono', ui-monospace, monospace;
@@ -1408,11 +1410,10 @@
     max-width: 1400px;
   }
   .achievements-page .page-h {
-    font-size: clamp(56px, 6vw, 96px);
-    font-weight: 900;
-    line-height: 0.95;
-    letter-spacing: -0.025em;
-    text-transform: uppercase;
+    font-size: calc(clamp(56px, 6vw, 96px) * var(--page-h-scale));
+    font-weight: var(--title-weight);
+    line-height: 1.05;
+    letter-spacing: -0.01em;
     margin-bottom: 56px;
   }
   .achievements-list {
@@ -1463,11 +1464,10 @@
     min-width: 0;
   }
   .achievement-title {
-    font-size: clamp(24px, 2.8vw, 44px);
-    font-weight: 900;
-    letter-spacing: -0.02em;
-    text-transform: uppercase;
-    line-height: 0.95;
+    font-size: calc(clamp(24px, 2.8vw, 44px) * var(--proj-title-scale));
+    font-weight: var(--title-weight);
+    letter-spacing: -0.01em;
+    line-height: 1.05;
   }
   .achievement-place {
     font-family: 'JetBrains Mono', ui-monospace, monospace;
@@ -1566,7 +1566,7 @@
   /* Mobile */
   @media (max-width: 720px) {
     .achievements-page { padding: 28px 18px 40px; }
-    .achievements-page .page-h { font-size: clamp(42px, 11vw, 64px); margin-bottom: 32px; }
+    .achievements-page .page-h { font-size: calc(clamp(42px, 11vw, 64px) * var(--page-h-scale)); margin-bottom: 32px; }
     .achievements-list { gap: 44px; }
     .achievement {
       grid-template-columns: 1fr;
@@ -1756,11 +1756,10 @@
     max-width: 1400px;
   }
   .text-page .page-h {
-    font-size: clamp(56px, 7vw, 120px);
-    font-weight: 900;
-    line-height: 0.95;
-    letter-spacing: -0.03em;
-    text-transform: uppercase;
+    font-size: calc(clamp(56px, 7vw, 120px) * var(--page-h-scale));
+    font-weight: var(--title-weight);
+    line-height: 1.05;
+    letter-spacing: -0.01em;
     grid-column: 1 / -1;
     margin-bottom: 40px;
   }
@@ -2103,7 +2102,7 @@
   @media (min-width: 1600px) and (max-width: 2199px) {
     .home-poster { padding: 28px 56px; }
     .home-poster .cell { padding: 20px; }
-    .home-poster .cell .title { font-size: clamp(32px, 3vw, 56px); }
+    .home-poster .cell .title { font-size: calc(clamp(32px, 3vw, 56px) * var(--home-title-scale)); }
     .proj-top, .proj-bottom { padding-left: 40px; padding-right: 40px; }
     .text-page { max-width: 1600px; padding: 92px 72px 72px; gap: 88px; }
     .achievements-page { max-width: 1560px; padding: 88px 72px 80px; }
@@ -2120,7 +2119,7 @@
     .sidenav a { font-size: 20px; }
     .home-poster { padding: 32px 48px; }
     .home-poster .cell { padding: 24px; }
-    .home-poster .cell .title { font-size: clamp(40px, 3.2vw, 64px); }
+    .home-poster .cell .title { font-size: calc(clamp(40px, 3.2vw, 64px) * var(--home-title-scale)); }
     .proj-top, .proj-bottom { padding-left: 48px; padding-right: 48px; }
     .text-page { padding: 96px 80px 80px; max-width: 1800px; gap: 96px; }
     .home-topline { padding: 14px 40px; font-size: 11px; }
@@ -2141,17 +2140,17 @@
     .home-poster { padding: 40px 56px; gap: 16px; }
     .home-poster .cell { padding: 28px; }
     .home-poster .cell .num { font-size: 12px; }
-    .home-poster .cell .title { font-size: clamp(48px, 3.6vw, 80px); }
+    .home-poster .cell .title { font-size: calc(clamp(48px, 3.6vw, 80px) * var(--home-title-scale)); }
     .home-poster .cell .meta { font-size: 12px; }
 
     .proj-top { padding: 32px 56px 22px; }
-    .proj-top .pj-title { font-size: clamp(40px, 3.6vw, 64px); }
+    .proj-top .pj-title { font-size: calc(clamp(40px, 3.6vw, 64px) * var(--proj-title-scale)); }
     .proj-top .pj-sub { font-size: 12px; }
     .proj-bottom { padding: 18px 56px 28px; font-size: 13px; }
     .proj-slide { padding: 48px 56px; }
 
     .text-page { padding: 120px 96px 96px; max-width: 2200px; gap: 120px; }
-    .text-page .page-h { font-size: clamp(96px, 7vw, 168px); margin-bottom: 56px; }
+    .text-page .page-h { font-size: calc(clamp(96px, 7vw, 168px) * var(--page-h-scale)); margin-bottom: 56px; }
     .text-page .body { font-size: 18px; line-height: 1.55; }
     .proj-description { font-size: 18px; line-height: 1.55; }
     .text-page .side { font-size: 13px; }
@@ -2172,7 +2171,7 @@
     .home-poster { padding: 60px 120px; gap: 24px; }
     .home-poster .cell { padding: 40px; }
     .home-poster .cell .num { font-size: 14px; }
-    .home-poster .cell .title { font-size: clamp(56px, 3.8vw, 96px); }
+    .home-poster .cell .title { font-size: calc(clamp(56px, 3.8vw, 96px) * var(--home-title-scale)); }
     .home-poster .cell .meta { font-size: 13px; }
     .home-poster .cell .thumb-frame {
       width: clamp(140px, 22vh, 300px);
@@ -2180,10 +2179,10 @@
     }
 
     .proj-top { padding: 48px 120px 32px; }
-    .proj-top .pj-title { font-size: clamp(48px, 4vw, 72px); }
+    .proj-top .pj-title { font-size: calc(clamp(48px, 4vw, 72px) * var(--proj-title-scale)); }
 
     .text-page { padding: 140px 120px 120px; max-width: 2400px; gap: 140px; }
-    .text-page .page-h { font-size: clamp(100px, 7.5vw, 180px); }
+    .text-page .page-h { font-size: calc(clamp(100px, 7.5vw, 180px) * var(--page-h-scale)); }
     .text-page .body { font-size: 20px; }
     .proj-description { font-size: 20px; }
   }
@@ -2196,9 +2195,9 @@
     .sidebar { padding: 20px 24px; }
     .home-poster { padding: 20px 32px; }
     .home-poster .cell { padding: 14px; }
-    .home-poster .cell .title { font-size: clamp(22px, 2.6vw, 44px); }
+    .home-poster .cell .title { font-size: calc(clamp(22px, 2.6vw, 44px) * var(--home-title-scale)); }
     .text-page { padding: 56px 60px 40px; }
-    .text-page .page-h { font-size: clamp(44px, 5.4vw, 88px); margin-bottom: 24px; }
+    .text-page .page-h { font-size: calc(clamp(44px, 5.4vw, 88px) * var(--page-h-scale)); margin-bottom: 24px; }
     /* Projekt: ciaśniejszy nagłówek i stopka — więcej pionu dla zdjęcia */
     .proj-top { padding: 16px 32px 12px; }
     .pj-projnav { margin-top: 6px; }
@@ -2209,7 +2208,7 @@
   /* Even shorter screens (1366x768 / 1280x720) */
   @media (min-width: 1025px) and (max-height: 780px) {
     .text-page { padding: 36px 60px 32px; }
-    .text-page .page-h { font-size: clamp(36px, 4.4vw, 64px); margin-bottom: 16px; }
+    .text-page .page-h { font-size: calc(clamp(36px, 4.4vw, 64px) * var(--page-h-scale)); margin-bottom: 16px; }
   }
 
   /* ============================================================
@@ -2231,7 +2230,7 @@
     .sidebar { padding: 24px 26px; }
     .home-poster { padding: 22px 48px; gap: 12px; }
     .home-poster .cell { padding: 16px; }
-    .home-poster .cell .title { font-size: clamp(26px, 2.7vw, 46px); letter-spacing: -0.03em; }
+    .home-poster .cell .title { font-size: calc(clamp(26px, 2.7vw, 46px) * var(--home-title-scale)); letter-spacing: -0.01em; }
     .home-poster .cell .num { font-size: 10px; }
     .home-poster .cell .meta { font-size: 10px; }
 
@@ -2258,11 +2257,11 @@
      and (min-width: 1600px) and (max-width: 1799px) {
     .home-poster { padding: 26px 56px; gap: 12px; }
     .home-poster .cell { padding: 18px; }
-    .home-poster .cell .title { font-size: clamp(28px, 2.65vw, 48px); letter-spacing: -0.03em; }
+    .home-poster .cell .title { font-size: calc(clamp(28px, 2.65vw, 48px) * var(--home-title-scale)); letter-spacing: -0.01em; }
     .home-poster .cell .num { font-size: 10px; }
     .home-poster .cell .meta { font-size: 11px; }
 
-    .proj-top .pj-title { font-size: clamp(30px, 2.8vw, 46px); }
+    .proj-top .pj-title { font-size: calc(clamp(30px, 2.8vw, 46px) * var(--proj-title-scale)); }
 
     .text-page { max-width: 1440px; padding: 80px 68px 64px; gap: 80px; }
     .achievements-page { max-width: 1460px; padding: 84px 68px 72px; }
@@ -2310,7 +2309,7 @@
     .home-poster .c6 { grid-column: 1; grid-row: 4; }
     .home-poster .c7 { grid-column: 2; grid-row: 4; }
     .home-poster .cell { padding: 14px; }
-    .home-poster .cell .title { font-size: clamp(20px, 3.2vw, 32px); }
+    .home-poster .cell .title { font-size: calc(clamp(20px, 3.2vw, 32px) * var(--home-title-scale)); }
     .home-poster .cell .thumb-frame {
       width: clamp(70px, 12vh, 130px);
       height: clamp(70px, 11vh, 130px);
@@ -2320,13 +2319,13 @@
 
     /* Project view */
     .proj-top { padding: 18px 24px 14px; }
-    .proj-top .pj-title { font-size: clamp(24px, 4.5vw, 40px); }
+    .proj-top .pj-title { font-size: calc(clamp(24px, 4.5vw, 40px) * var(--proj-title-scale)); }
     .proj-bottom { padding: 14px 24px 18px; }
     .proj-slide { padding: 20px 24px; }
 
     /* Text pages */
     .text-page { padding: 56px 28px 32px; gap: 32px; }
-    .text-page .page-h { font-size: clamp(40px, 7vw, 72px); margin-bottom: 28px; }
+    .text-page .page-h { font-size: calc(clamp(40px, 7vw, 72px) * var(--page-h-scale)); margin-bottom: 28px; }
     .text-page .body { font-size: 14px; }
     .text-page .side { font-size: 11px; }
   }
@@ -2439,7 +2438,7 @@
        telefonu podgląd z boku ścisnąłby tytuł do pionowego paska liter. */
     .home-poster .cell .title {
       display: block;
-      font-size: clamp(28px, 8vw, 48px);
+      font-size: calc(clamp(28px, 8vw, 48px) * var(--home-title-scale));
     }
     /* Dotyk nie zna najechania kursorem, więc kafel pokazuje zdjęcia sam —
        co 1,5 s inne, losowo z cyklu (app.js: startHomeRotation). Strona
@@ -2488,7 +2487,7 @@
       gap: 10px;
       padding: 16px 18px;
     }
-    .proj-top .pj-title { font-size: clamp(28px, 8vw, 40px); }
+    .proj-top .pj-title { font-size: calc(clamp(28px, 8vw, 40px) * var(--proj-title-scale)); }
     .pj-projnav { font-size: 10px; gap: 10px; margin-top: 8px; }
     .pj-projnav-btn { max-width: 130px; }
     /* Wysokość sceny ustawia JS pod bieżące zdjęcie (app.js: fitProjectStage).
@@ -2563,7 +2562,7 @@
       overflow: visible;
     }
     .text-page .page-h {
-      font-size: clamp(42px, 11vw, 72px);
+      font-size: calc(clamp(42px, 11vw, 72px) * var(--page-h-scale));
       margin-bottom: 16px;
     }
     .text-page .body { font-size: 14px; }
@@ -2612,12 +2611,12 @@
     /* Poster */
     .home-poster { padding: 14px; gap: 6px; }
     .home-poster .cell { padding: 12px; min-height: 90px; gap: 20px; }
-    .home-poster .cell .title { font-size: clamp(22px, 7vw, 32px); }
+    .home-poster .cell .title { font-size: calc(clamp(22px, 7vw, 32px) * var(--home-title-scale)); }
     .home-poster .cell .num { font-size: 9px; }
 
     /* Project view */
     .proj-top { padding: 14px; }
-    .proj-top .pj-title { font-size: clamp(22px, 7vw, 30px); }
+    .proj-top .pj-title { font-size: calc(clamp(22px, 7vw, 30px) * var(--proj-title-scale)); }
     .proj-top .pj-sub { font-size: 10px; }
     .proj-stage { min-height: 280px; }
     .proj-slide { padding: 10px; }
@@ -2627,7 +2626,7 @@
 
     /* Text pages */
     .text-page { padding: 24px 14px 32px; gap: 24px; }
-    .text-page .page-h { font-size: clamp(30px, 10vw, 44px); margin-bottom: 12px; }
+    .text-page .page-h { font-size: calc(clamp(30px, 10vw, 44px) * var(--page-h-scale)); margin-bottom: 12px; }
     .text-page .body { font-size: 14px; line-height: 1.5; }
     .proj-description { font-size: 14px; line-height: 1.5; padding: 18px 20px 28px; }
     .text-page .side { font-size: 11px; }
@@ -2719,7 +2718,7 @@
       padding: 8px;
       gap: 8px;
     }
-    .home-poster .cell .title { font-size: clamp(14px, 2.5vw, 22px); }
+    .home-poster .cell .title { font-size: calc(clamp(14px, 2.5vw, 22px) * var(--home-title-scale)); }
     .home-poster .cell .num { font-size: 9px; }
     .home-poster .cell .meta { font-size: 9px; }
     .home-poster .cell .thumb-frame { display: none !important; }
@@ -2728,7 +2727,7 @@
     .project { height: auto; }
     .proj-stage { height: calc(100vh - 100px); min-height: 220px; }
     .proj-top { padding: 8px 16px; flex-direction: row; gap: 10px; }
-    .proj-top .pj-title { font-size: clamp(18px, 3vw, 26px); }
+    .proj-top .pj-title { font-size: calc(clamp(18px, 3vw, 26px) * var(--proj-title-scale)); }
     .proj-bottom { padding: 6px 16px; flex-direction: row; font-size: 10px; gap: 12px; }
     .proj-nav-left, .proj-nav-right { display: block; }
     .proj-nav-arrow { font-size: 11px; }
@@ -2740,7 +2739,7 @@
       grid-template-columns: 1fr 1fr;
       padding: 20px 24px; gap: 28px;
     }
-    .text-page .page-h { font-size: clamp(28px, 5vw, 40px); margin-bottom: 14px; grid-column: 1 / -1; }
+    .text-page .page-h { font-size: calc(clamp(28px, 5vw, 40px) * var(--page-h-scale)); margin-bottom: 14px; grid-column: 1 / -1; }
     .text-page .body { font-size: 13px; }
     .proj-description { font-size: 13px; padding: 16px 16px 24px; }
 
